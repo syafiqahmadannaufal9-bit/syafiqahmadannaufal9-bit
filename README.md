@@ -3,7 +3,7 @@
 I'm a Software Engineering student passionate about crafting digital experiences with modern design principles. I enjoy building functional, aesthetic, and scalable web applications.
 
 ### 🛠️ Tech Stack & Tools
-<!-- Gunakan badge dari shields.io untuk tampilan profesional -->
+<!-- Badge dari shields.io -->
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -17,13 +17,8 @@ I'm a Software Engineering student passionate about crafting digital experiences
 *   Enhancing **Project Habit Tracker**, integrating robust backend solutions and modern UI frameworks.
 
 ### 🏆 GitHub Analytics & Achievements
-<!-- Ini akan memunculkan kartu statistik dinamis secara otomatis -->
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=syafiqahmadannaufal9-bit&show_icons=true&theme=radical" alt="Syafiq's GitHub Stats" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syafiqahmadannaufal9-bit&layout=compact&theme=radical" alt="Top Languages" />
-</div>
+<!-- Bagian statistik yang sudah diperbaiki dan disejajarkan -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=syafiqahmadannaufal9-bit&show_icons=true&theme=radical" alt="Syafiq's GitHub Stats" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=syafiqahmadannaufal9-bit&layout=compact&theme=radical" alt="Top Languages" height="180" />
+</p>
