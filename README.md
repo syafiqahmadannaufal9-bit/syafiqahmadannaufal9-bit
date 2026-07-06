@@ -16,9 +16,10 @@ I'm a Software Engineering student passionate about crafting digital experiences
 *   Developing dynamic web interfaces using **GSAP** for smooth animations.
 *   Enhancing **Project Habit Tracker**, integrating robust backend solutions and modern UI frameworks.
 
-### 🏆 GitHub Analytics & Achievements
-<!-- Bagian statistik yang sudah diperbaiki dan disejajarkan -->
+### 🏆 GitHub Achievements & Trophies
+<!-- Menggunakan GitHub Profile Trophy dengan tema Radical yang stabil -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=syafiqahmadannaufal9-bit&show_icons=true&theme=radical" alt="Syafiq's GitHub Stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=syafiqahmadannaufal9-bit&layout=compact&theme=radical" alt="Top Languages" height="180" />
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=syafiqahmadannaufal9-bit&theme=radical&column=4&margin-w=15&margin-h=15" alt="Syafiq's GitHub Trophies" />
+  </a>
 </p>
