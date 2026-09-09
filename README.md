@@ -1,4 +1,4 @@
-# Hi there, I'm Syafiq Ahmad! 👋
+# Hi there, I'm Maiden Rey as Anam! 👋
 
 I'm a Software Engineering student passionate about crafting digital experiences with modern design principles. I enjoy building functional, aesthetic, and scalable web applications.
 
